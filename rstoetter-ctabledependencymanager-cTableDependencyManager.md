@@ -87,10 +87,6 @@ for ( $i = 0; $i < $obj_table_dependency_manager->GetTableDependencyCount( ); $i
 -------
 
 
-* [[cTableDependencyManager::GetAllReferencingTables()]]
-
-
-
 * [[cTableDependencyManager::GetTableDependency()]]
 
 
