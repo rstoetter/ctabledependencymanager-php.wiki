@@ -15,7 +15,7 @@ the repository rstoetter\\ctabledependencymanager-php helps you to keep track of
 
 * The main class is **[cTableDependencyManager](rstoetter-ctabledependencymanager-cTableDependencyManager)** which manages the various dependencies of a certain table in the database
 * The cTableDependencyManager uses the class **[cTableDependency](rstoetter-ctabledependencymanager-cTableDependency)** which holds one dependency between two tables
-* The class cTableDependency uses the class **[cTableDependencyPath](rstoetter-ctabledependencymanager-cTableDependencyPath)** which implements the dependency path between two tables
+* The class cTableDependency uses the class **[cTableDependencyPath](rstoetter-ctabledependencymanager-cTableDependencyPath)** which implements the dependency path between two tables providing the dependency path between the two tables
 
 <!---
 * The class **[<the class name>](<the name of the maintainer>-<the name of the namespace without the maintainer>-<the class name>)** <the description>
