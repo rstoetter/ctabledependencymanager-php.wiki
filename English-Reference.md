@@ -9,20 +9,35 @@ the repository rstoetter\\ctabledependencymanager-php helps you to keep track of
 
 - The namespace of the classes is **\\rstoetter\\ctabledependencymanager**.
 
-## overview
+## The API for those, who want to use the classes in their code
+
+  - the classes are listed in the **[Api Index](pub-rstoetter-ctabledependencymanager--index)**
 
 - The repository consists of
 
-* The main class is **[cTableDependencyManager](rstoetter-ctabledependencymanager-cTableDependencyManager)** which manages the various dependencies of a certain table in the database
-* The cTableDependencyManager uses the class **[cTableDependency](rstoetter-ctabledependencymanager-cTableDependency)** which holds one dependency between two tables
-* The class cTableDependency uses the class **[cTableDependencyPath](rstoetter-ctabledependencymanager-cTableDependencyPath)** which implements the dependency path between two tables providing the dependency path between the two tables
+  - The main class
 
-<!---
-* The class **[<the class name>](<the name of the maintainer>-<the name of the namespace without the maintainer>-<the class name>)** <the description>
-  
-  ie:
-* The class **[cBalancedBinaryTreeNode](rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode)** which represents a node in the tree
--->
+    **[cTableDependencyManager](pub-rstoetter-ctabledependencymanager-cTableDependencyManager)** which implements the Table Dependency Manager
+
+  - Helper classes 
+    **[cTableDependency](pub-rstoetter-ctabledependencymanager-cTableDependency)** which implements a dependency between two tables
+    **[cTableDependencyPath](pub-rstoetter-ctabledependencymanager-cTableDependencyPath)** which implements a
+single dependency path
+
+## The Dev API for developers, who want to add features to the classes or to subclass the classes
+
+  - the classes are listed in the **[Api Index](dev-rstoetter-ctabledependencymanager--index)**
+
+- The repository consists of
+
+  - The main class
+
+    **[cTableDependencyManager](dev-rstoetter-ctabledependencymanager-cTableDependencyManager)** which implements the Table Dependency Manager
+
+  - Helper classes 
+    **[cTableDependency](dev-rstoetter-ctabledependencymanager-cTableDependency)** which implements a dependency between two tables
+    **[cTableDependencyPath](dev-rstoetter-ctabledependencymanager-cTableDependencyPath)** which implements a
+single dependency path
 
 ## howto
 
