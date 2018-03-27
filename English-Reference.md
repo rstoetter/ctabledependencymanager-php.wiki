@@ -93,10 +93,12 @@ _____
 
 ## The API documentation
 
-- If you want to use the repository \\rstoetter\\ctabledependencymanager-php in your projects, then use the reference: [[ApiIndex]]
+- If you want to use the repository \\rstoetter\\ctabledependencymanager-php in your projects, then use the reference: [[pub-rstoetter-ctabledependencymanager--index.md]]
 
-- If you want to use protected methods and member variables by subclassing the classes of the repository \\rstoetter\\ctabledependencymanager-php in your projects, then use the reference: [[DevApiIndex]]
+- If you want to use protected methods and member variables by subclassing the classes of the repository \\rstoetter\\ctabledependencymanager-php in your projects, then use the reference: [[dev-rstoetter-ctabledependencymanager--index.md]]
 
 _____
+
+
 
 
