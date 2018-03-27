@@ -26,7 +26,7 @@ single dependency path
 
 ## The Dev API for developers, who want to add features to the classes or to subclass the classes
 
-  - the classes are listed in the **[Api Index](dev-rstoetter-ctabledependencymanager--index)**
+  - the classes are listed in the **[Developers Api Index](dev-rstoetter-ctabledependencymanager--index)**
 
 - The repository consists of
 
